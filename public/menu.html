@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The menu — Otto’s cafe, Marfa, Texas</title>
+  <meta name="description" content="The full Otto’s menu: breakfast, lunch, coffee and pie, served all day on Main Street in Marfa, Texas. See every dish with a photo, price and what is in it.">
+  <link rel="icon" type="image/png" href="assets/img/misc-1.png">
+  <link rel="preload" href="assets/fonts/slow-morning.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/general-sans-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="kit.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body class="page page--menu">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="nav nav--page" id="nav">
+    <div class="nav__pill">
+      <div class="nav__row">
+        <a class="nav__logo ot-hand" href="index.html" aria-label="Otto’s — home"><span class="ot-roll"><span>Otto’s</span><span aria-hidden="true">Otto’s</span></span></a>
+        <nav class="nav__links" aria-label="Main">
+          <a class="ot-hand ot-left ot-drawn" href="menu.html" aria-current="page"><span class="ot-roll"><span>Menu</span><span aria-hidden="true">Menu</span></span><svg class="ot-scribble" viewBox="0 0 60 10" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 6 C 12 2 20 8 30 5 C 40 2 48 8 58 4"/></svg></a><a class="ot-hand ot-left" href="reviews.html"><span class="ot-roll"><span>Reviews</span><span aria-hidden="true">Reviews</span></span><svg class="ot-scribble" viewBox="0 0 60 10" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 6 C 12 2 20 8 30 5 C 40 2 48 8 58 4"/></svg></a><a class="ot-hand ot-left" href="story.html"><span class="ot-roll"><span>Our story</span><span aria-hidden="true">Our story</span></span><svg class="ot-scribble" viewBox="0 0 60 10" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 6 C 12 2 20 8 30 5 C 40 2 48 8 58 4"/></svg></a><a class="ot-hand ot-left" href="catering.html"><span class="ot-roll"><span>Catering</span><span aria-hidden="true">Catering</span></span><svg class="ot-scribble" viewBox="0 0 60 10" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 6 C 12 2 20 8 30 5 C 40 2 48 8 58 4"/></svg></a><a class="ot-hand ot-left" href="visit.html"><span class="ot-roll"><span>Visit</span><span aria-hidden="true">Visit</span></span><svg class="ot-scribble" viewBox="0 0 60 10" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 6 C 12 2 20 8 30 5 C 40 2 48 8 58 4"/></svg></a>
+        </nav>
+        <a class="ot-hand ot-pill nav__cta" href="index.html#book" style="--fill:#f1c840;--ink:#0d3f87;--flood:#efe6d2;--flood-ink:#0d3f87"><span class="ot-roll"><span>Book a table</span><span aria-hidden="true">Book a table</span></span></a>
+        <button class="nav__burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navSheet"><span></span><span></span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="navsheet" id="navSheet" aria-hidden="true" aria-label="Menu">
+    <div>
+      <p class="navsheet__label">Otto’s · Marfa, Texas</p>
+      <nav class="navsheet__list" aria-label="Mobile">
+        <a href="index.html">Home <em>01</em></a>
+        <a href="menu.html" aria-current="page">Menu <em>02</em></a><a href="reviews.html">Reviews <em>03</em></a><a href="story.html">Our story <em>04</em></a><a href="catering.html">Catering <em>05</em></a><a href="visit.html">Visit <em>06</em></a>
+      </nav>
+    </div>
+    <div class="navsheet__foot">
+      <a class="ot-hand ot-pill" href="index.html#book" style="--fill:#f1c840;--ink:#0d3f87;--flood:#efe6d2;--flood-ink:#0d3f87"><span class="ot-roll"><span>Book a table</span><span aria-hidden="true">Book a table</span></span></a>
+      <p>214 Main Street, Marfa, Texas 79843<br><a href="tel:+14325550142" style="color:inherit">(432) 555-0142</a></p>
+    </div>
+  </div>
+
+  <main id="main">
+    <header class="phero phero--navy">
+      <div class="wrap phero__inner">
+        <p class="eyebrow">Otto’s · Breakfast, lunch &amp; coffee</p>
+        <h1 class="phero__title">The <em>menu</em></h1>
+        <p class="phero__lead">Served all day, until we close. Everything is made here, every morning — the bread at five, the pie at six, the coffee all day long.</p>
+        <ul class="phero__meta">
+          <li>Breakfast until close</li>
+          <li>Pie sells out by two</li>
+          <li>Gluten-free on request</li>
+        </ul>
+      </div>
+      <img class="phero__art" src="assets/img/d-cherry-pie.webp" alt="" width="1200" height="960" loading="lazy">
+      <svg class="phero__swash" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M -20 40 C 220 6 420 54 700 30 C 940 10 1140 52 1460 22"/></svg>
+    </header>
+
+    <section class="sec sec--cream" id="dishes" aria-label="All dishes">
+      <div class="chipsbar">
+        <div class="wrap chipsbar__in">
+          <div id="chips" role="group" aria-label="Filter dishes" style="display:flex;gap:10px"></div>
+          <p class="chipsbar__count" id="mgridCount" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="wrap">
+        <noscript><p class="menu-foot">Please turn on JavaScript to see the full menu, or call us on (432) 555-0142.</p></noscript>
+        <div class="mgrid" id="mgrid" style="padding-top:34px"></div>
+        <div class="menu-foot">
+          <p>Prices include tax and we add nothing. If you have a food allergy or need something changed, tell us before you order — most plates can be made gluten-free or without meat. Tap any dish for a closer look.</p>
+          <div class="menu-foot__cta">
+            <a class="ot-hand ot-pill" href="index.html#book" style="--fill:#0d3f87;--ink:#efe6d2;--flood:#f1c840;--flood-ink:#0d3f87"><span class="ot-roll"><span>Book a table</span><span aria-hidden="true">Book a table</span></span></a>
+            <a class="btn btn--navy" href="index.html#lazy">Spin the lazy Susan
+              <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h13M9.5 1.5L14 6l-4.5 4.5"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec--navy sec--tight" aria-label="Good to know">
+      <div class="wrap">
+        <div class="stats stats--3">
+          <div class="stat" data-reveal>
+            <span class="stat__n">5 am</span>
+            <span class="stat__l">The bread goes in the oven at five. The sourdough starter — Dolly — is older than the cafe.</span>
+          </div>
+          <div class="stat" data-reveal style="--d:90ms">
+            <span class="stat__n">12 m</span>
+            <span class="stat__l">Our eggs come from a farm down the road and the produce truck arrives every morning at seven.</span>
+          </div>
+          <div class="stat" data-reveal style="--d:180ms">
+            <span class="stat__n">$38</span>
+            <span class="stat__l">Whole cherry pies to take home, ordered a day ahead. Pecan is $42. Call us and we will keep one aside.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Dish preview dialog -->
+  <div class="dishmodal" id="dishModal" role="dialog" aria-modal="true" aria-labelledby="dishTitle" hidden aria-hidden="true">
+    <div class="dishmodal__scrim"></div>
+    <div class="dishmodal__box">
+      <div class="dishmodal__media">
+        <img src="assets/img/d-cherry-pie.webp" alt="" width="1200" height="960">
+        <span class="dishmodal__cat"></span>
+        <span class="pt" style="--tag-fill:#f1c840;--tag-ink:#0d3f87"><svg viewBox="0 0 100 60" preserveAspectRatio="none" aria-hidden="true"><path d="M3.5 6.2C22 3.6 58 2 95.4 2.6C97.6 18 97 37 98.6 53.4C70 55 34 56.4 5.6 58.4C3 41 4.4 24 3.5 6.2Z"/></svg><span>$0</span></span>
+      </div>
+      <div class="dishmodal__side">
+        <button class="dishmodal__close" type="button" aria-label="Close preview">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14"/></svg>
+        </button>
+        <p class="eyebrow" style="margin-bottom:12px">Otto’s · Marfa, Texas</p>
+        <h2 class="dishmodal__title" id="dishTitle"></h2>
+        <p class="dishmodal__note"></p>
+        <div class="dishmodal__list">
+          <p>What’s in it</p>
+          <ul class="dishmodal__ing"></ul>
+        </div>
+        <div class="dishmodal__pair"><strong>Goes well with</strong><span class="dishmodal__pair-t"></span></div>
+        <ul class="dcard__tags dishmodal__tags"></ul>
+        <div class="dishmodal__cta">
+          <a class="ot-hand ot-pill" href="index.html#book" style="--fill:#0d3f87;--ink:#efe6d2;--flood:#f1c840;--flood-ink:#0d3f87"><span class="ot-roll"><span>Book a table</span><span aria-hidden="true">Book a table</span></span></a>
+          <a class="btn btn--navy dishmodal__ls" href="index.html#lazy">See it on the lazy Susan</a>
+        </div>
+        <div class="dishmodal__pager">
+          <button class="dishmodal__prev" type="button">← Previous dish</button>
+          <span class="dishmodal__count"></span>
+          <button class="dishmodal__next" type="button">Next dish →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot__top">
+        <h2 class="foot__title">See you soon</h2>
+        <svg class="foot__heart" viewBox="0 0 340 340" aria-hidden="true"><path d="M170 286 C 112 246 42 190 42 118 C 42 64 100 40 140 74 C 160 90 168 110 172 130 C 180 106 196 84 220 72 C 270 48 318 84 316 138 C 314 202 244 250 170 286 Z" /><path d="M 176 122 C 186 98 206 78 226 70 C 240 64 254 66 266 76" /><path d="M 170 286 C 210 316 280 324 330 292 C 356 276 366 252 356 232" /></svg>
+      </div>
+      <div class="foot__cols">
+        <div class="foot__cta">
+          <p>Breakfast, lunch and good coffee, all day, on Main Street.</p>
+          <a class="ot-hand ot-pill" href="index.html#book" style="--fill:#f1c840;--ink:#0d3f87;--flood:#efe6d2;--flood-ink:#0d3f87"><span class="ot-roll"><span>Book a table</span><span aria-hidden="true">Book a table</span></span></a>
+        </div>
+        <div class="foot__col">
+          <h3>Menu</h3>
+          <a href="menu.html">The menu</a>
+          <a href="menu.html">Order for pickup</a>
+          <a href="catering.html">Catering</a>
+          <a href="catering.html#gift">Gift cards</a>
+        </div>
+        <div class="foot__col">
+          <h3>Visit</h3>
+          <a href="visit.html">Hours and directions</a>
+          <a href="visit.html#whats-on">What’s on</a>
+          <a href="story.html">Our story</a>
+          <a href="reviews.html">Guest reviews</a>
+          <a href="visit.html#faq">Questions</a>
+          <a href="story.html#jobs">Jobs</a>
+        </div>
+        <div class="foot__col">
+          <h3>Say hello</h3>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+          <a href="mailto:hello@ottosmarfa.com">Email us</a>
+        </div>
+      </div>
+      <div class="foot__bar">
+        <p>© Otto’s, 214 Main Street, Marfa, Texas 79843</p>
+        <div class="foot__legal">
+          <a href="visit.html#privacy">Privacy</a>
+          <a href="visit.html#accessibility">Accessibility</a>
+        </div>
+      </div>
+      <p class="foot__credit">
+        <span>Designed &amp; developed by <strong>Mahmoud Atya Kasem</strong> <span class="foot__dot">·</span> 2025</span>
+        <span>Made in Marfa, Texas</span>
+      </p>
+    </div>
+  </footer>
+  <script src="site.js"></script>
+  <script src="menu.js"></script>
+</body>
+</html>

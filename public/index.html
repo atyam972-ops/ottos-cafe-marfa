@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Otto’s cafe in Marfa, Texas: breakfast, lunch and coffee</title>
+  <meta name="description" content="An all-day cafe on Main Street in Marfa, Texas, with one long table. Breakfast, lunch, good coffee and pie. See the menu, the hours and book a table.">
+  <link rel="icon" type="image/png" href="assets/img/misc-1.png">
+  <link rel="preload" href="assets/fonts/slow-morning.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/general-sans-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="kit.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+
+  <!-- Page cover: lifts on load -->
+  <div class="cover" id="cover" aria-hidden="true"></div>
+
+  <!-- ===== Navigation ===== -->
+  <div class="nav" id="nav">
+    <div class="nav__pill">
+      <div class="nav__row">
+        <a class="nav__logo ot-hand" href="#top" aria-label="Otto’s — home">
+          <span class="ot-roll"><span>Otto’s</span><span aria-hidden="true">Otto’s</span></span>
+        </a>
+        <nav class="nav__links" aria-label="Main">
+          <a class="ot-hand ot-left" href="menu.html">
+            <span class="ot-roll"><span>Menu</span><span aria-hidden="true">Menu</span></span>
+            <svg class="ot-scribble" viewBox="0 0 60 10" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 6 C 12 2 20 8 30 5 C 40 2 48 8 58 4"/></svg>
+          </a>
+          <a class="ot-hand ot-left" href="reviews.html">
+            <span class="ot-roll"><span>Reviews</span><span aria-hidden="true">Reviews</span></span>
+            <svg class="ot-scribble" viewBox="0 0 60 10" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 6 C 12 2 20 8 30 5 C 40 2 48 8 58 4"/></svg>
+          </a>
+          <a class="ot-hand ot-left" href="story.html">
+            <span class="ot-roll"><span>Our story</span><span aria-hidden="true">Our story</span></span>
+            <svg class="ot-scribble" viewBox="0 0 60 10" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 6 C 12 2 20 8 30 5 C 40 2 48 8 58 4"/></svg>
+          </a>
+          <a class="ot-hand ot-left" href="catering.html">
+            <span class="ot-roll"><span>Catering</span><span aria-hidden="true">Catering</span></span>
+            <svg class="ot-scribble" viewBox="0 0 60 10" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 6 C 12 2 20 8 30 5 C 40 2 48 8 58 4"/></svg>
+          </a>
+          <a class="ot-hand ot-left" href="visit.html">
+            <span class="ot-roll"><span>Visit</span><span aria-hidden="true">Visit</span></span>
+            <svg class="ot-scribble" viewBox="0 0 60 10" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 6 C 12 2 20 8 30 5 C 40 2 48 8 58 4"/></svg>
+          </a>
+        </nav>
+        <a class="ot-hand ot-pill nav__cta" href="#book" style="--fill:#f1c840;--ink:#0d3f87;--flood:#efe6d2;--flood-ink:#0d3f87">
+          <span class="ot-roll"><span>Book a table</span><span aria-hidden="true">Book a table</span></span>
+        </a>
+        <button class="nav__burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navSheet"><span></span><span></span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="navsheet" id="navSheet" aria-hidden="true" aria-label="Menu">
+    <div>
+      <p class="navsheet__label">Otto’s · Marfa, Texas</p>
+      <nav class="navsheet__list" aria-label="Mobile">
+          <a href="index.html">Home <em>01</em></a>
+          <a href="menu.html">Menu <em>02</em></a>
+          <a href="reviews.html">Reviews <em>03</em></a>
+          <a href="story.html">Our story <em>04</em></a>
+          <a href="catering.html">Catering <em>05</em></a>
+          <a href="visit.html">Visit <em>06</em></a>
+      </nav>
+    </div>
+    <div class="navsheet__foot">
+      <a class="ot-hand ot-pill" href="#book" style="--fill:#f1c840;--ink:#0d3f87;--flood:#efe6d2;--flood-ink:#0d3f87">
+        <span class="ot-roll"><span>Book a table</span><span aria-hidden="true">Book a table</span></span>
+      </a>
+      <p>214 Main Street, Marfa, Texas 79843<br><a href="tel:+14325550142" style="color:inherit">(432) 555-0142</a></p>
+    </div>
+  </div>
+
+  <main id="top">
+
+    <!-- ===== Hero ===== -->
+    <header class="hero">
+      <div class="hero__inner">
+        <svg class="hero__swash" viewBox="0 0 520 220" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M -10 78 C 100 88 150 172 262 160 C 340 152 372 116 480 142" />
+        </svg>
+        <h1 class="hero__title bt-load">Stay for pie</h1>
+        <img class="hero__pie" src="assets/img/pie-whole.webp" alt="A cherry pie with one slice pulled away, cherries scattered around it" width="1436" height="1404">
+        <img class="hero__slice" src="assets/img/pie-slice.webp" alt="One slice of cherry pie with a lattice crust" width="827" height="752">
+        <img class="hero__cherry" src="assets/img/cherry.webp" alt="A red cherry on its stem" width="216" height="347">
+        <span class="pt hero__tag" style="--tag-fill:#f1c840;--tag-ink:#0d3f87" aria-label="Cherry pie, six dollars">
+          <svg viewBox="0 0 100 60" preserveAspectRatio="none" aria-hidden="true"><path d="M3.5 6.2C22 3.6 58 2 95.4 2.6C97.6 18 97 37 98.6 53.4C70 55 34 56.4 5.6 58.4C3 41 4.4 24 3.5 6.2Z"/></svg>
+          <span>$6</span>
+        </span>
+        <div class="hero__welcome">
+          <p>Breakfast, lunch and good coffee, all day, on Main Street. The pie is usually gone by two.</p>
+          <a class="ot-hand ot-pill" href="#book" style="--fill:#f1c840;--ink:#0d3f87;--flood:#efe6d2;--flood-ink:#0d3f87">
+            <span class="ot-roll"><span>Book a table</span><span aria-hidden="true">Book a table</span></span>
+          </a>
+        </div>
+        <p class="hero__meta"><span data-open-status>Closed now, opens 6 am</span><br>214 Main Street, Marfa, Texas 79843</p>
+      </div>
+    </header>
+
+    <!-- ===== Welcome note ===== -->
+    <section class="welcome" aria-label="Welcome to Otto’s">
+      <svg class="welcome__line" viewBox="0 0 1440 280" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M -40 70 C 200 0 320 170 540 150 C 720 134 760 6 950 30 C 1070 46 1100 78 1190 142 C 1280 206 1380 236 1500 208" />
+      </svg>
+      <div class="wrap">
+        <p class="welcome__text">Eggs from down the road, bread baked at five, and a coffee pot that never runs dry. Come hungry and stay as long as you like.</p>
+      </div>
+    </section>
+
+    <!-- ===== The menu ===== -->
+    <section class="menu" id="menu">
+      <div class="wrap">
+        <div class="menu__head">
+          <h2 class="h-display">The menu</h2>
+          <p class="menu__note">Served all day, until we close. If you have a food allergy, please tell us before you order.</p>
+        </div>
+
+        <!-- Breakfast -->
+        <div class="group">
+          <h3 class="group__title">Breakfast</h3>
+          <div class="cards">
+            <article class="dish" data-rise>
+              <a class="mc" href="menu.html?dish=full-otto" aria-label="The full Otto, 15 dollars">
+                <div class="mc__tile" style="background:var(--yellow)">
+                  <div class="mc__up" style="--tilt:-1deg">
+                    <img src="assets/img/d-full-otto.webp" alt="The full Otto: scrambled eggs, sausage, potatoes and sourdough" loading="lazy" width="1200" height="960">
+                  </div>
+                </div>
+                <div class="mc__words"><h3>The full Otto</h3><p>Scrambled eggs, sausage, potatoes, sourdough</p></div>
+                <span class="pt mc__price" style="--tag-fill:#f1c840;--tag-ink:#0d3f87" aria-hidden="true"><svg viewBox="0 0 100 60" preserveAspectRatio="none"><path d="M3.5 6.2C22 3.6 58 2 95.4 2.6C97.6 18 97 37 98.6 53.4C70 55 34 56.4 5.6 58.4C3 41 4.4 24 3.5 6.2Z"/></svg><span>$15</span></span>
+              </a>
+            </article>
+            <article class="dish" data-rise>
+              <a class="mc" href="menu.html?dish=berry-waffle" aria-label="Berry waffle, 12 dollars">
+                <div class="mc__tile" style="background:var(--sky)">
+                  <div class="mc__up" style="--tilt:-1.6deg">
+                    <img src="assets/img/d-berry-waffle.webp" alt="Berry waffle with raspberries, blueberries and dark syrup" loading="lazy" width="1344" height="1344">
+                  </div>
+                </div>
+                <div class="mc__words"><h3>Berry waffle</h3><p>Raspberries, blueberries, dark syrup</p></div>
+                <span class="pt mc__price" style="--tag-fill:#f1c840;--tag-ink:#0d3f87" aria-hidden="true"><svg viewBox="0 0 100 60" preserveAspectRatio="none"><path d="M3.5 6.2C22 3.6 58 2 95.4 2.6C97.6 18 97 37 98.6 53.4C70 55 34 56.4 5.6 58.4C3 41 4.4 24 3.5 6.2Z"/></svg><span>$12</span></span>
+              </a>
+            </article>
+            <article class="dish" data-rise>
+              <a class="mc" href="menu.html?dish=two-eggs" aria-label="Two eggs your way, 9 dollars">
+                <div class="mc__tile" style="background:var(--red)">
+                  <div class="mc__up" style="--tilt:1.4deg">
+                    <img src="assets/img/d-two-eggs.webp" alt="Two eggs with buttered toast and jam" loading="lazy" width="1200" height="960">
+                  </div>
+                </div>
+                <div class="mc__words"><h3>Two eggs your way</h3><p>With buttered toast and jam</p></div>
+                <span class="pt mc__price" style="--tag-fill:#f1c840;--tag-ink:#0d3f87" aria-hidden="true"><svg viewBox="0 0 100 60" preserveAspectRatio="none"><path d="M3.5 6.2C22 3.6 58 2 95.4 2.6C97.6 18 97 37 98.6 53.4C70 55 34 56.4 5.6 58.4C3 41 4.4 24 3.5 6.2Z"/></svg><span>$9</span></span>
+              </a>
+            </article>
+            <article class="dish" data-rise>
+              <a class="mc" href="menu.html?dish=pancakes" aria-label="Pancakes, 11 dollars">
+                <div class="mc__tile" style="background:var(--sky)">
+                  <div class="mc__up" style="--tilt:2deg">
+                    <img src="assets/img/d-pancakes.webp" alt="A stack of three pancakes with cherry sauce" loading="lazy" width="1200" height="960">
+                  </div>
+                </div>
+                <div class="mc__words"><h3>Pancakes</h3><p>A stack of three, cherry sauce</p></div>
+                <span class="pt mc__price" style="--tag-fill:#f1c840;--tag-ink:#0d3f87" aria-hidden="true"><svg viewBox="0 0 100 60" preserveAspectRatio="none"><path d="M3.5 6.2C22 3.6 58 2 95.4 2.6C97.6 18 97 37 98.6 53.4C70 55 34 56.4 5.6 58.4C3 41 4.4 24 3.5 6.2Z"/></svg><span>$11</span></span>
+              </a>
+            </article>
+          </div>
+        </div>
+
+        <!-- Lunch -->
+        <div class="group">
+          <h3 class="group__title">Lunch</h3>
+          <div class="cards">
+            <article class="dish" data-rise>
+              <a class="mc" href="menu.html?dish=burger" aria-label="Half burger and chips, 13 dollars">
+                <div class="mc__tile" style="background:var(--yellow)">
+                  <div class="mc__up" style="--tilt:1.2deg">
+                    <img src="assets/img/d-burger.webp" alt="Half a burger with house pickles and a pile of chips" loading="lazy" width="1200" height="960">
+                  </div>
+                </div>
+                <div class="mc__words"><h3>Half burger and chips</h3><p>Quarter pound, house pickles, brioche</p></div>
+                <span class="pt mc__price" style="--tag-fill:#f1c840;--tag-ink:#0d3f87" aria-hidden="true"><svg viewBox="0 0 100 60" preserveAspectRatio="none"><path d="M3.5 6.2C22 3.6 58 2 95.4 2.6C97.6 18 97 37 98.6 53.4C70 55 34 56.4 5.6 58.4C3 41 4.4 24 3.5 6.2Z"/></svg><span>$13</span></span>
+              </a>
+            </article>
+            <article class="dish" data-rise>
+              <a class="mc" href="menu.html?dish=soup" aria-label="Tomato soup, 8 dollars">
+                <div class="mc__tile" style="background:var(--red)">
+                  <div class="mc__up" style="--tilt:-1.8deg">
+                    <img src="assets/img/d-soup.webp" alt="Tomato soup with parsley and croutons" loading="lazy" width="1200" height="960">
+                  </div>
+                </div>
+                <div class="mc__words"><h3>Tomato soup</h3><p>Roasted tomatoes, parsley, croutons</p></div>
+                <span class="pt mc__price" style="--tag-fill:#f1c840;--tag-ink:#0d3f87" aria-hidden="true"><svg viewBox="0 0 100 60" preserveAspectRatio="none"><path d="M3.5 6.2C22 3.6 58 2 95.4 2.6C97.6 18 97 37 98.6 53.4C70 55 34 56.4 5.6 58.4C3 41 4.4 24 3.5 6.2Z"/></svg><span>$8</span></span>
+              </a>
+            </article>
+            <article class="dish" data-rise>
+              <a class="mc" href="menu.html?dish=salad" aria-label="Chicken salad, 14 dollars">
+                <div class="mc__tile" style="background:var(--sky)">
+                  <div class="mc__up" style="--tilt:2deg">
+                    <img src="assets/img/d-salad.webp" alt="Chicken salad with little gem, radicchio, apple and herbs" loading="lazy" width="1200" height="960">
+                  </div>
+                </div>
+                <div class="mc__words"><h3>Chicken salad</h3><p>Little gem, radicchio, apple, herbs</p></div>
+                <span class="pt mc__price" style="--tag-fill:#f1c840;--tag-ink:#0d3f87" aria-hidden="true"><svg viewBox="0 0 100 60" preserveAspectRatio="none"><path d="M3.5 6.2C22 3.6 58 2 95.4 2.6C97.6 18 97 37 98.6 53.4C70 55 34 56.4 5.6 58.4C3 41 4.4 24 3.5 6.2Z"/></svg><span>$14</span></span>
+              </a>
+            </article>
+            <article class="dish" data-rise>
+              <a class="mc" href="menu.html?dish=pickle-dog" aria-label="Pickle dog, 10 dollars">
+                <div class="mc__tile" style="background:var(--yellow)">
+                  <div class="mc__up" style="--tilt:-1.4deg">
+                    <img src="assets/img/d-pickle-dog.webp" alt="A hot dog with jalapeño, pink onion and mustard" loading="lazy" width="1200" height="960">
+                  </div>
+                </div>
+                <div class="mc__words"><h3>Pickle dog</h3><p>Jalapeño, pink onion, mustard</p></div>
+                <span class="pt mc__price" style="--tag-fill:#f1c840;--tag-ink:#0d3f87" aria-hidden="true"><svg viewBox="0 0 100 60" preserveAspectRatio="none"><path d="M3.5 6.2C22 3.6 58 2 95.4 2.6C97.6 18 97 37 98.6 53.4C70 55 34 56.4 5.6 58.4C3 41 4.4 24 3.5 6.2Z"/></svg><span>$10</span></span>
+              </a>
+            </article>
+          </div>
+        </div>
+
+        <!-- Coffee and pie -->
+        <div class="group">
+          <h3 class="group__title">Coffee and pie</h3>
+          <div class="cards">
+            <article class="dish" data-rise>
+              <a class="mc" href="menu.html?dish=black-coffee" aria-label="Black coffee, 3 dollars">
+                <div class="mc__tile" style="background:var(--red)">
+                  <div class="mc__up" style="--tilt:-1deg">
+                    <img src="assets/img/d-black-coffee.webp" alt="A cup of black coffee" loading="lazy" width="1200" height="960">
+                  </div>
+                </div>
+                <div class="mc__words"><h3>Black coffee</h3><p>Free refills until we close. Oat or almond milk, 75 cents</p></div>
+                <span class="pt mc__price" style="--tag-fill:#f1c840;--tag-ink:#0d3f87" aria-hidden="true"><svg viewBox="0 0 100 60" preserveAspectRatio="none"><path d="M3.5 6.2C22 3.6 58 2 95.4 2.6C97.6 18 97 37 98.6 53.4C70 55 34 56.4 5.6 58.4C3 41 4.4 24 3.5 6.2Z"/></svg><span>$3</span></span>
+              </a>
+            </article>
+            <article class="dish" data-rise>
+              <a class="mc" href="menu.html?dish=iced-coffee" aria-label="Iced coffee, 5 dollars">
+                <div class="mc__tile" style="background:var(--sky)">
+                  <div class="mc__up" style="--tilt:1.6deg">
+                    <img src="assets/img/d-iced-coffee.webp" alt="Iced coffee poured over big ice" loading="lazy" width="1200" height="960">
+                  </div>
+                </div>
+                <div class="mc__words"><h3>Iced coffee</h3><p>Brewed overnight, poured over big ice</p></div>
+                <span class="pt mc__price" style="--tag-fill:#f1c840;--tag-ink:#0d3f87" aria-hidden="true"><svg viewBox="0 0 100 60" preserveAspectRatio="none"><path d="M3.5 6.2C22 3.6 58 2 95.4 2.6C97.6 18 97 37 98.6 53.4C70 55 34 56.4 5.6 58.4C3 41 4.4 24 3.5 6.2Z"/></svg><span>$5</span></span>
+              </a>
+            </article>
+            <article class="dish" data-rise>
+              <a class="mc" href="menu.html?dish=orange-juice" aria-label="Fresh orange juice, 6 dollars">
+                <div class="mc__tile" style="background:var(--yellow)">
+                  <div class="mc__up" style="--tilt:-2deg">
+                    <img src="assets/img/d-orange-juice.webp" alt="Orange slices and peel around a paper straw" loading="lazy" width="1200" height="960">
+                  </div>
+                </div>
+                <div class="mc__words"><h3>Fresh orange juice</h3><p>Four oranges, nothing else</p></div>
+                <span class="pt mc__price" style="--tag-fill:#f1c840;--tag-ink:#0d3f87" aria-hidden="true"><svg viewBox="0 0 100 60" preserveAspectRatio="none"><path d="M3.5 6.2C22 3.6 58 2 95.4 2.6C97.6 18 97 37 98.6 53.4C70 55 34 56.4 5.6 58.4C3 41 4.4 24 3.5 6.2Z"/></svg><span>$6</span></span>
+              </a>
+            </article>
+            <article class="dish" data-rise>
+              <a class="mc" href="menu.html?dish=cherry-pie" aria-label="Cherry pie, 6 dollars">
+                <div class="mc__tile" style="background:var(--red)">
+                  <div class="mc__up" style="--tilt:1.2deg">
+                    <img src="assets/img/d-cherry-pie.webp" alt="A slice of cherry pie with a lattice top" loading="lazy" width="1200" height="960">
+                  </div>
+                </div>
+                <div class="mc__words"><h3>Cherry pie</h3><p>Lattice top, baked every morning</p></div>
+                <span class="pt mc__price" style="--tag-fill:#f1c840;--tag-ink:#0d3f87" aria-hidden="true"><svg viewBox="0 0 100 60" preserveAspectRatio="none"><path d="M3.5 6.2C22 3.6 58 2 95.4 2.6C97.6 18 97 37 98.6 53.4C70 55 34 56.4 5.6 58.4C3 41 4.4 24 3.5 6.2Z"/></svg><span>$6</span></span>
+              </a>
+            </article>
+          </div>
+        </div>
+
+        <div class="menu__more" data-rise-sm>
+          <a class="ot-hand ot-pill ot-tall menu__all" href="menu.html" style="--fill:#0d3f87;--ink:#efe6d2;--flood:#f1c840;--flood-ink:#0d3f87">
+            <span class="ot-roll"><span>See the whole menu</span><span aria-hidden="true">See the whole menu</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Lazy Susan ===== -->
+    <section class="lazy" id="lazy" aria-label="The full menu on the lazy Susan">
+      <div class="ls" id="ls" role="group" aria-label="Dishes on the lazy Susan" tabindex="0">
+        <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+          <clipPath id="lsClip" clipPathUnits="objectBoundingBox"><path id="lsClipPath" d=""/></clipPath>
+        </svg>
+        <div class="ls__hub" id="lsHub">
+          <div class="ls__wheel" id="lsWheel"></div>
+        </div>
+        <div class="ls__price" id="lsPriceWrap"><div class="ls__price-in" id="lsPrice"></div></div>
+        <div class="ls__center" id="lsCenter">
+          <div class="ls__text" id="lsText" aria-live="polite"></div>
+          <div class="ls__controls">
+            <button class="ot-round" id="lsPrev" type="button" aria-label="Previous dish">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transform:scaleX(-1)"><path d="M7 4l5 5-5 5"/></svg>
+            </button>
+            <a class="ot-hand ot-pill" id="lsOrder" href="menu.html?dish=full-otto" style="--fill:#efe6d2;--ink:#0d3f87;--flood:#f1c840;--flood-ink:#0d3f87">
+              <span class="ot-roll"><span>Order this</span><span aria-hidden="true">Order this</span></span>
+            </a>
+            <button class="ot-round" id="lsNext" type="button" aria-label="Next dish">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4l5 5-5 5"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== One long table ===== -->
+    <section class="lt" id="visit" aria-label="One long table">
+      <div class="lt-room">
+        <div class="lt-stage">
+          <div class="lt-track">
+            <div class="lt-head">
+              <h2 class="lt-title">One long table</h2>
+              <p class="lt-intro">There is one table at Otto’s, and everybody sits at it. Keep scrolling and you will see who comes by.</p>
+            </div>
+            <p class="lt-title lt-ending" aria-hidden="true">Room for one more</p>
+            <div class="lt-top"></div>
+            <ul class="lt-places">
+              <li class="lt-place">
+                <span class="lt-plate" style="--s:0.78;--lift:-1;--turn:20"><img src="assets/img/s-coffee.webp" alt="A cup of black coffee" loading="lazy"></span>
+                <span class="lt-words"><span class="lt-time">6 am</span><p>The farmers, and the first pot of black coffee.</p></span>
+              </li>
+              <li class="lt-place">
+                <span class="lt-plate" style="--s:1.12;--lift:-3;--turn:-20"><img src="assets/img/s-eggs.webp" alt="Scrambled eggs, sausage, potatoes and toast" loading="lazy"></span>
+                <span class="lt-words"><span class="lt-time">8 am</span><p>The school run. The full Otto, cut in half and shared.</p></span>
+              </li>
+              <li class="lt-place">
+                <span class="lt-plate" style="--s:1.22;--lift:2;--turn:-8"><img src="assets/img/s-fry.webp" alt="Fried eggs, bacon, hash browns and toast" loading="lazy"></span>
+                <span class="lt-words"><span class="lt-time">10 am</span><p>Late risers. Two eggs, any way they like them.</p></span>
+              </li>
+              <li class="lt-place">
+                <span class="lt-plate" style="--s:1.16;--lift:-3;--turn:10"><img src="assets/img/s-burger.webp" alt="Half a burger with chips" loading="lazy"></span>
+                <span class="lt-words"><span class="lt-time">Noon</span><p>Main Street closes for lunch. Half burgers all round.</p></span>
+              </li>
+              <li class="lt-place">
+                <span class="lt-plate" style="--s:0.96;--lift:2;--turn:30"><img src="assets/img/s-soup.webp" alt="Tomato soup with croutons" loading="lazy"></span>
+                <span class="lt-words"><span class="lt-time">1 pm</span><p>Whoever is passing through, and a bowl of tomato soup.</p></span>
+              </li>
+              <li class="lt-place">
+                <span class="lt-plate" style="--s:0.98;--lift:-2;--turn:0"><img src="assets/img/s-pie.webp" alt="A slice of cherry pie" loading="lazy"></span>
+                <span class="lt-words"><span class="lt-time">3 pm</span><p>Last call, and the last slice of cherry pie.</p></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== On the line (yellow) ===== -->
+    <section class="line" aria-label="On the line">
+      <div class="wrap">
+
+        <div class="line__photos">
+          <svg class="line__wire" viewBox="0 0 1200 180" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M -30 78 C 240 26 520 152 780 74 C 960 20 1100 84 1230 44" />
+          </svg>
+
+          <a class="polaroid" style="--tilt:-4deg;--dy:8px" href="reviews.html" aria-label="Last slice — gone by two">
+            <span class="polaroid__swing">
+              <span class="peg peg--red" aria-hidden="true"></span>
+              <span class="polaroid__paper">
+                <img class="polaroid__img" src="assets/img/p-last-slice.jpg" alt="A slice of cherry pie on a blue and white plate, the rest of the pie behind it" loading="lazy" width="1200" height="1800">
+                <span class="polaroid__words"><span class="polaroid__title">Last slice</span><span class="polaroid__note">Gone by two</span></span>
+                <svg class="polaroid__like" viewBox="0 0 64 58" aria-hidden="true"><path d="M 31 56 C 22 47 3 37 2 19 C 1 7 10 1 18 2 C 25 3 30 8 32 15 C 35 7 41 1 49 2 C 59 3 63 12 61 22 C 58 37 41 46 31 56 Z"/></svg>
+              </span>
+            </span>
+          </a>
+          <a class="polaroid" style="--tilt:3.5deg;--dy:40px" href="reviews.html" aria-label="First pot — weekdays at six">
+            <span class="polaroid__swing">
+              <span class="peg peg--red" aria-hidden="true"></span>
+              <span class="polaroid__paper">
+                <img class="polaroid__img" src="assets/img/p-first-pot.jpg" alt="Coffee poured from a glass pot into a white mug on a wooden table" loading="lazy" width="1200" height="1600">
+                <span class="polaroid__words"><span class="polaroid__title">First pot</span><span class="polaroid__note">Weekdays at six</span></span>
+                <svg class="polaroid__like" viewBox="0 0 64 58" aria-hidden="true"><path d="M 31 56 C 22 47 3 37 2 19 C 1 7 10 1 18 2 C 25 3 30 8 32 15 C 35 7 41 1 49 2 C 59 3 63 12 61 22 C 58 37 41 46 31 56 Z"/></svg>
+              </span>
+            </span>
+          </a>
+          <a class="polaroid" style="--tilt:4deg;--dy:14px" href="reviews.html" aria-label="Good boy — waiting for toast">
+            <span class="polaroid__swing">
+              <span class="peg peg--red" aria-hidden="true"></span>
+              <span class="polaroid__paper">
+                <img class="polaroid__img" src="assets/img/p-good-boy.jpg" alt="A small white terrier on the deck next to an outdoor table" loading="lazy" width="1200" height="1800">
+                <span class="polaroid__words"><span class="polaroid__title">Good boy</span><span class="polaroid__note">Waiting for toast</span></span>
+                <svg class="polaroid__like" viewBox="0 0 64 58" aria-hidden="true"><path d="M 31 56 C 22 47 3 37 2 19 C 1 7 10 1 18 2 C 25 3 30 8 32 15 C 35 7 41 1 49 2 C 59 3 63 12 61 22 C 58 37 41 46 31 56 Z"/></svg>
+              </span>
+            </span>
+          </a>
+          <a class="polaroid" style="--tilt:-5deg;--dy:44px" href="reviews.html" aria-label="Save me one — the counter at noon">
+            <span class="polaroid__swing">
+              <span class="peg peg--red" aria-hidden="true"></span>
+              <span class="polaroid__paper">
+                <img class="polaroid__img" src="assets/img/p-save-me-one.jpg" alt="Diner stools along an orange counter, drinks fridges behind" loading="lazy" width="1200" height="800">
+                <span class="polaroid__words"><span class="polaroid__title">Save me one</span><span class="polaroid__note">The counter at noon</span></span>
+                <svg class="polaroid__like" viewBox="0 0 64 58" aria-hidden="true"><path d="M 31 56 C 22 47 3 37 2 19 C 1 7 10 1 18 2 C 25 3 30 8 32 15 C 35 7 41 1 49 2 C 59 3 63 12 61 22 C 58 37 41 46 31 56 Z"/></svg>
+              </span>
+            </span>
+          </a>
+          <a class="polaroid polaroid--yours" style="--tilt:3.5deg;--dy:30px" href="reviews.html#write" aria-label="Yours next — tag us and we hang it up">
+            <span class="polaroid__swing">
+              <span class="peg peg--red" aria-hidden="true"></span>
+              <span class="polaroid__paper">
+                <span class="polaroid__drawing" aria-hidden="true">
+                  <svg viewBox="0 0 196 245">
+                    <path d="M118 198 C 84 170 44 140 42 96 C 40 66 68 50 94 66 C 108 74 118 90 124 108 C 130 90 142 74 158 64 C 186 48 214 66 212 96 C 209 138 158 170 118 198"/>
+                    <path d="M124 108 C 144 132 170 140 190 128 C 206 118 208 100 194 92 C 180 84 164 100 174 118 C 190 142 164 164 126 188"/>
+                  </svg>
+                </span>
+                <span class="polaroid__words"><span class="polaroid__title">Yours next</span><span class="polaroid__note">Tag us and we hang it up</span></span>
+              </span>
+            </span>
+          </a>
+        </div>
+
+        <div class="line__row">
+          <h2 class="h-display">On the line</h2>
+          <div class="line__side">
+            <p>Follow along for today’s pie and the first pot of the morning. Tag us and we will hang your photo up too.</p>
+            <div class="socials">
+              <a class="social" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Otto’s on Instagram">
+                <span class="social__tile social__tile--red" style="--r:-6deg">
+                  <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="9" width="30" height="30" rx="9" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="24" cy="24" r="7" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="34" cy="14" r="2.6" fill="currentColor"/></svg>
+                </span>
+                <span class="social__label">Instagram</span>
+              </a>
+              <a class="social" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Otto’s on Facebook">
+                <span class="social__tile social__tile--navy" style="--r:2deg">
+                  <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M27 40 V26 h5 l1-6 h-6 v-4 c0-2 1-3 3-3 h3 V8 c-1 0-3-.4-5-.4 -5 0-8 3-8 8 v4.4 h-5 V26 h5 v14" fill="currentColor"/></svg>
+                </span>
+                <span class="social__label">Facebook</span>
+              </a>
+              <a class="social" href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="Otto’s on TikTok">
+                <span class="social__tile social__tile--sky" style="--r:9deg">
+                  <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M28 8 c 1 6 5 9 11 10 v6 c-4 0-8-1-11-3 v12 c0 6-4 10-10 10 -5 0-9-4-9-9 0-5 4-9 9-9 1 0 2 0 3 .5 v6 c-1-.4-2-.7-3-.7 -2 0-3 1.3-3 2.7 0 2 1.3 3.3 3 3.3 2 0 4-1.4 4-4.6 V8 Z" fill="currentColor"/></svg>
+                </span>
+                <span class="social__label">TikTok</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <svg class="line__ribbon" viewBox="0 0 1440 520" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M -30 40 C 180 110 330 10 560 110 C 760 196 880 250 1080 190 C 1240 142 1350 120 1470 170" />
+      </svg>
+    </section>
+
+    <!-- ===== Booking ===== -->
+    <section class="book" id="book">
+      <svg class="book__ribbon" viewBox="0 0 420 560" aria-hidden="true">
+        <path d="M 80 -30 C 170 60 380 50 372 150 C 366 226 236 248 216 304 C 196 358 300 372 450 362" />
+      </svg>
+
+      <div class="wrap">
+        <h2 class="h-display book__title">Pull up a chair</h2>
+
+        <form class="form" id="bookForm" novalidate>
+          <div class="book__grid">
+            <div class="book__col book__col--seats">
+              <div class="ch" id="chairs" role="group" aria-label="Tap a chair for everyone who is coming">
+                <div class="ch-row" style="--n:8"></div>
+              </div>
+              <div class="tf book__tf" id="tf" role="group" aria-label="How many of you?" style="--size:84px;--slim:60px">
+                <div>
+                  <button type="button" class="ot-round" id="partyMinus" aria-label="One chair less">
+                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 9h12"/></svg>
+                  </button>
+                  <strong aria-live="polite"><span>Table for</span><i id="partyNum"><span>3</span></i></strong>
+                  <button type="button" class="ot-round" id="partyPlus" aria-label="One more chair">
+                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 9h12M9 3v12"/></svg>
+                  </button>
+                </div>
+              </div>
+              <p class="party__note">More than eight? The whole room is on the <a href="catering.html">Catering page</a>.</p>
+            </div>
+
+            <div class="book__col book__col--form">
+              <div class="fields">
+                <label class="field">
+                  <span>Day</span>
+                  <span class="field__box">
+                    <select name="day" id="daySelect" aria-label="Day" required></select>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9 L12 15 L18 9"/></svg>
+                  </span>
+                </label>
+                <label class="field">
+                  <span>Time</span>
+                  <span class="field__box">
+                    <select name="time" id="timeSelect" aria-label="Time" required></select>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9 L12 15 L18 9"/></svg>
+                  </span>
+                </label>
+                <label class="field">
+                  <span>Your name</span>
+                  <span class="field__box"><input type="text" name="name" placeholder="First and last" autocomplete="name" required minlength="2" maxlength="60"></span>
+                </label>
+                <label class="field">
+                  <span>Phone</span>
+                  <span class="field__box"><input type="tel" name="phone" placeholder="(432) 555 0199" autocomplete="tel" inputmode="tel" required maxlength="24"></span>
+                </label>
+              </div>
+
+              <div class="form__submit">
+                <button class="ot-hand ot-pill ot-tall form__btn" type="submit" style="--fill:#0d3f87;--ink:#efe6d2;--flood:#f1c840;--flood-ink:#0d3f87">
+                  <span class="ot-roll"><span>Book this table</span><span aria-hidden="true">Book this table</span></span>
+                </button>
+                <p class="form__fine">No deposit. We text you back to say yes. Your number is only used for this table.</p>
+                <a class="form__call" href="tel:+14325550142">Or call (432) 555 0142</a>
+              </div>
+            </div>
+          </div>
+          <p class="form__done" id="formDone" role="status" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot__top">
+        <h2 class="foot__title">See you soon</h2>
+        <svg class="foot__heart" viewBox="0 0 340 340" aria-hidden="true">
+          <path d="M170 286 C 112 246 42 190 42 118 C 42 64 100 40 140 74 C 160 90 168 110 172 130 C 180 106 196 84 220 72 C 270 48 318 84 316 138 C 314 202 244 250 170 286 Z" />
+          <path d="M 176 122 C 186 98 206 78 226 70 C 240 64 254 66 266 76" />
+          <path d="M 170 286 C 210 316 280 324 330 292 C 356 276 366 252 356 232" />
+        </svg>
+      </div>
+
+      <div class="foot__cols">
+        <div class="foot__cta">
+          <p>Breakfast, lunch and good coffee, all day, on Main Street.</p>
+          <a class="ot-hand ot-pill" href="#book" style="--fill:#f1c840;--ink:#0d3f87;--flood:#efe6d2;--flood-ink:#0d3f87">
+            <span class="ot-roll"><span>Book a table</span><span aria-hidden="true">Book a table</span></span>
+          </a>
+        </div>
+        <div class="foot__col">
+          <h3>Menu</h3>
+          <a href="menu.html">The menu</a>
+          <a href="menu.html">Order for pickup</a>
+          <a href="catering.html">Catering</a>
+          <a href="catering.html#gift">Gift cards</a>
+        </div>
+        <div class="foot__col">
+          <h3>Visit</h3>
+          <a href="visit.html">Hours and directions</a>
+          <a href="visit.html#whats-on">What’s on</a>
+          <a href="story.html">Our story</a>
+          <a href="reviews.html">Guest reviews</a>
+          <a href="visit.html#faq">Questions</a>
+          <a href="story.html#jobs">Jobs</a>
+        </div>
+        <div class="foot__col">
+          <h3>Say hello</h3>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+          <a href="mailto:hello@ottosmarfa.com">Email us</a>
+        </div>
+      </div>
+
+      <div class="foot__bar">
+        <p>© Otto’s, 214 Main Street, Marfa, Texas 79843</p>
+        <div class="foot__legal">
+          <a href="visit.html#privacy">Privacy</a>
+          <a href="visit.html#accessibility">Accessibility</a>
+        </div>
+      </div>
+      <p class="foot__credit">
+        <span>Designed &amp; developed by <strong>Mahmoud Atya Kasem</strong> <span class="foot__dot">·</span> 2025</span>
+        <span>Made in Marfa, Texas</span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="site.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

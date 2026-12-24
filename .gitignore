@@ -1,0 +1,10 @@
+# local data + runtime files
+data/
+server.log
+server.pid
+__pycache__/
+*.pyc
+
+# deploy tooling
+.vercel/
+node_modules/
