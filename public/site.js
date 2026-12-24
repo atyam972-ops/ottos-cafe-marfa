@@ -6,7 +6,7 @@
 
   function $(s, r) { return (r || document).querySelector(s); }
   function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var reduce = false; /* animations forced on by user request */
 
   /* ---------- Mobile menu sheet ---------- */
   var burger = $('.nav__burger');

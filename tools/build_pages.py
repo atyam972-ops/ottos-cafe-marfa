@@ -165,7 +165,7 @@ MENU_BODY = '''
           <li>Gluten-free on request</li>
         </ul>
       </div>
-      <img class="phero__art" src="assets/img/d-cherry-pie.webp" alt="" width="1200" height="960" loading="lazy">
+      <img class="phero__art" src="assets/img/d-cherry-pie.webp" alt="" width="1200" height="960" loading="eager" decoding="async" fetchpriority="high">
       <svg class="phero__swash" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M -20 40 C 220 6 420 54 700 30 C 940 10 1140 52 1460 22"/></svg>
     </header>
 
@@ -283,7 +283,7 @@ REVIEWS_BODY = '''
           <li>Updated every week</li>
         </ul>
       </div>
-      <img class="phero__art" src="assets/img/d-pancakes.webp" alt="" width="1200" height="960" loading="lazy">
+      <img class="phero__art" src="assets/img/d-pancakes.webp" alt="" width="1200" height="960" loading="eager" decoding="async" fetchpriority="high">
       <svg class="phero__swash" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M -20 34 C 240 60 460 8 720 34 C 980 58 1180 10 1460 36"/></svg>
     </header>
 
@@ -400,7 +400,7 @@ STORY_BODY = '''
           <li>Still one room</li>
         </ul>
       </div>
-      <img class="phero__art" src="assets/img/d-croissant.webp" alt="" width="1200" height="960" loading="lazy">
+      <img class="phero__art" src="assets/img/d-croissant.webp" alt="" width="1200" height="960" loading="eager" decoding="async" fetchpriority="high">
       <svg class="phero__swash" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M -20 40 C 220 6 420 54 700 30 C 940 10 1140 52 1460 22"/></svg>
     </header>
 
@@ -483,10 +483,10 @@ STORY_BODY = '''
           <p class="sec__lead">The long table, the counter, the dog on the step. Photos by guests, taped to the wall by us.</p>
         </div>
         <div class="gal gal--light">
-          <figure data-reveal><img src="assets/img/p-last-slice.jpg" alt="A plate of pie and a slice on the table" width="1200" height="1800" loading="lazy"><figcaption>Last slice</figcaption></figure>
-          <figure data-reveal style="--d:90ms"><img src="assets/img/p-good-boy.jpg" alt="A small dog waiting outside the cafe" width="1200" height="1800" loading="lazy"><figcaption>The greeter</figcaption></figure>
-          <figure data-reveal style="--d:180ms"><img src="assets/img/p-save-me-one.jpg" alt="The counter and stools at Otto’s at noon" width="1200" height="1800" loading="lazy"><figcaption>The counter at noon</figcaption></figure>
-          <figure data-reveal style="--d:270ms"><img src="assets/img/p-first-pot.jpg" alt="Coffee being poured into a mug" width="1200" height="1800" loading="lazy"><figcaption>First pot, 6 am</figcaption></figure>
+          <figure data-reveal><img src="assets/img/p-last-slice.webp" alt="A plate of pie and a slice on the table" width="1200" height="1800" loading="lazy" decoding="async"><figcaption>Last slice</figcaption></figure>
+          <figure data-reveal style="--d:90ms"><img src="assets/img/p-good-boy.webp" alt="A small dog waiting outside the cafe" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>The greeter</figcaption></figure>
+          <figure data-reveal style="--d:180ms"><img src="assets/img/p-save-me-one.webp" alt="The counter and stools at Otto’s at noon" width="1200" height="900" loading="lazy" decoding="async"><figcaption>The counter at noon</figcaption></figure>
+          <figure data-reveal style="--d:270ms"><img src="assets/img/p-first-pot.webp" alt="Coffee being poured into a mug" width="683" height="1024" loading="lazy" decoding="async"><figcaption>First pot, 6 am</figcaption></figure>
         </div>
       </div>
     </section>
@@ -538,7 +538,7 @@ CATERING_BODY = '''
           <li>Marfa and within 90 miles</li>
         </ul>
       </div>
-      <img class="phero__art phero__art--wide" src="assets/img/s-coffee.webp" alt="" width="1344" height="1344" loading="lazy">
+      <img class="phero__art phero__art--wide" src="assets/img/s-coffee.webp" alt="" width="1344" height="1344" loading="eager" decoding="async" fetchpriority="high">
       <svg class="phero__swash" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M -20 34 C 240 60 460 8 720 34 C 980 58 1180 10 1460 36"/></svg>
     </header>
 
@@ -721,7 +721,7 @@ VISIT_BODY = '''
           <li>Walk-ins always welcome</li>
         </ul>
       </div>
-      <img class="phero__art" src="assets/img/d-black-coffee.webp" alt="" width="1200" height="960" loading="lazy">
+      <img class="phero__art" src="assets/img/d-black-coffee.webp" alt="" width="1200" height="960" loading="eager" decoding="async" fetchpriority="high">
       <svg class="phero__swash" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M -20 40 C 220 6 420 54 700 30 C 940 10 1140 52 1460 22"/></svg>
     </header>
 

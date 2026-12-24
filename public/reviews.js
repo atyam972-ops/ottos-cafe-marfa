@@ -39,7 +39,7 @@
   if (!grid) return;
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var ESC = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var reduce = false; /* animations forced on by user request */
 
   function stars(n) {
     var out = '';

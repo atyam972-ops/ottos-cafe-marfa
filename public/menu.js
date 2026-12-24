@@ -168,7 +168,7 @@
   var modal = document.getElementById('dishModal');
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var ESC = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var reduce = false; /* animations forced on by user request */
 
   var state = { cat: 'all', list: DISHES.slice(), open: -1, lastFocus: null };
 
@@ -188,7 +188,7 @@
         '<a class="dcard__link" href="?dish=' + d.id + '" aria-label="' + ESC(d.name) + ', ' + priceLabel(d.price) + '. See the dish."></a>' +
         '<figure class="dcard__fig dcard__fig--' + d.kind + '" style="--tile:' + tile + '">' +
           (d.badge ? '<span class="dcard__badge' + (d.tone ? ' dcard__badge--' + d.tone : '') + '">' + ESC(d.badge) + '</span>' : '') +
-          '<img src="' + d.img + '" alt="' + ESC(d.name) + '" loading="lazy" width="900" height="720">' +
+          '<img src="' + d.img + '" alt="' + ESC(d.name) + '" loading="lazy" decoding="async" width="' + (d.kind === 'cut' ? 1200 : 900) + '" height="' + (d.kind === 'cut' ? 960 : 900) + '">' +
           '<span class="pt" style="--tag-fill:#f1c840;--tag-ink:#0d3f87"><svg viewBox="0 0 100 60" preserveAspectRatio="none" aria-hidden="true"><path d="M3.5 6.2C22 3.6 58 2 95.4 2.6C97.6 18 97 37 98.6 53.4C70 55 34 56.4 5.6 58.4C3 41 4.4 24 3.5 6.2Z"/></svg><span>' + priceLabel(d.price) + '</span></span>' +
         '</figure>' +
         '<div class="dcard__body">' +
