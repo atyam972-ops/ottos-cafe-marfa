@@ -8,3 +8,5 @@ __pycache__/
 # deploy tooling
 .vercel/
 node_modules/
+.vercel
+.env*
