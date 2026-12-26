@@ -275,14 +275,16 @@ body.nav-open { overflow: hidden; }
 .phero__art {
   position: absolute;
   right: 2%;
-  bottom: -4%;
+  bottom: 0;
   width: clamp(220px, 29vw, 460px);
+  height: auto;
+  object-fit: contain;
   z-index: 1;
   pointer-events: none;
   filter: drop-shadow(0 24px 30px rgba(4, 16, 40, .28));
   transform: rotate(8deg);
 }
-.phero__art--wide { right: 0; bottom: -8%; width: clamp(260px, 33vw, 500px); }
+.phero__art--wide { right: 0; bottom: 0; width: clamp(260px, 33vw, 500px); height: auto; }
 .phero__swash {
   position: absolute;
   left: 0;
@@ -344,8 +346,9 @@ body.nav-open { overflow: hidden; }
   .sec__lead { justify-self: start; }
 }
 @media (max-width: 700px) {
-  .phero__art { width: 58vw; right: -12%; bottom: auto; top: 90px; opacity: .92; }
-  .phero__art--wide { width: 66vw; top: 70px; }
+  .phero { padding-bottom: 190px; }
+  .phero__art { width: min(44vw, 190px); right: 3%; bottom: 8px; top: auto; opacity: .95; }
+  .phero__art--wide { width: min(40vw, 170px); top: auto; bottom: 8px; }
   .phero__lead { max-width: 92%; }
 }
 

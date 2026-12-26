@@ -538,7 +538,7 @@ CATERING_BODY = '''
           <li>Marfa and within 90 miles</li>
         </ul>
       </div>
-      <img class="phero__art phero__art--wide" src="assets/img/s-coffee.webp" alt="" width="1344" height="1344" loading="eager" decoding="async" fetchpriority="high">
+      <img class="phero__art phero__art--wide" src="assets/img/s-coffee.webp" alt="" width="1000" height="1000" loading="eager" decoding="async" fetchpriority="high">
       <svg class="phero__swash" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M -20 34 C 240 60 460 8 720 34 C 980 58 1180 10 1460 36"/></svg>
     </header>
 
